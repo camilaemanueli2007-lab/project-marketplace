@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cherry Shop</title>
+    <link rel="stylesheet" href="../project-marketplace/style.css">
+    <link rel="icon" href="../project-marketplace/imgs/cherry.png">
+</head>
+
+<body>
+    
+<header>
+    <img class="logo" src="../project-marketplace/imgs/cherry.png" width="50px" height="50px">
+    <h1 class="title">Cherry Shop</h1>
+    <h3>Mini Marketplace</h3>
+</header>
+
+<main class="conteudo">
+ 
+    <section id="vitrine" aria-label="Produtos"></section>
+
+    <aside id="carrinho">
+      <h2>Seu carrinho</h2>
+      <ul id="lista-carrinho"></ul>
+      <p class="total">Total: <strong id="total-carrinho">R$ 0,00</strong></p>
+      <button id="btn-finalizar" type="button">Finalizar Compra</button>
+      <p id="msg-carrinho" class="mensagem" role="status"></p>
+    </aside>
+
+    <section id="checkout" hidden>
+      <h2>Checkout</h2>
+      <p>Valor a pagar: <strong id="total-checkout">R$ 0,00</strong></p>
+
+      <form id="form-entrega">
+        <label for="input-cep">CEP</label>
+        <div class="linha">
+          <input id="input-cep" type="text" inputmode="numeric" maxlength="9" placeholder="30123456" required>
+          <button id="btn-cep" type="button">Buscar CEP</button>
+        </div>
+        <p id="msg-cep" class="mensagem" role="status"></p>
+
+        <label for="input-rua">Logradouro (Rua)</label>
+        <input id="input-rua" type="text" required>
+
+        <label for="input-bairro">Bairro</label>
+        <input id="input-bairro" type="text" required>
+
+        <label for="input-cidade">Cidade/UF</label>
+        <input id="input-cidade" type="text" required>
+
+        <label for="input-numero">Número</label>
+        <input id="input-numero" type="text" required>
+
+        <button type="submit">Confirmar Pedido</button>
+      </form>
+    </section>
+
+    <section id="confirmacao" hidden>
+      <p id="msg-confirmacao"></p>
+    </section>
+</main>
+
+<footer>
+     
+    <img class="logo" src="../project-marketplace/imgs/cherry.png" width="50px" height="50px">
+    <h1 class="title">Cherry Shop</h1>
+<p>Todos os direitos reservados.</p>
+</footer>
+
+<script src="../project-marketplace/script.js"></script>
+</body>
+
+</html>

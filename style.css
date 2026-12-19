@@ -1,0 +1,27 @@
+body {
+    background-color: rgb(255, 228, 233);
+    
+}
+
+footer {
+    background-color: #ffc0da;
+    padding: 15px;
+}
+header {
+    background-color: #ffc0da;
+    padding: 25px;
+    margin-top: -10px;
+    margin-left: -20px;
+    margin-right: -20px;
+}
+h3{
+    margin-left: 20px;
+}
+.logo {
+
+}
+.title {
+    font-family: cursive;
+    margin-left: 70px;
+    margin-top: -55px;
+}
