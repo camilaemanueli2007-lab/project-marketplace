@@ -1,27 +1,134 @@
-body {
-    background-color: rgb(255, 228, 233);
+
+
+header {
+    background-color: #ff9ec6;
+    padding: 25px;
     
 }
 
-footer {
-    background-color: #ffc0da;
-    padding: 15px;
-}
-header {
-    background-color: #ffc0da;
-    padding: 25px;
-    margin-top: -10px;
-    margin-left: -20px;
-    margin-right: -20px;
-}
-h3{
-    margin-left: 20px;
-}
-.logo {
-
-}
 .title {
     font-family: cursive;
     margin-left: 70px;
     margin-top: -55px;
 }
+:root {
+  --tinta: #a81479;
+  --destaque: #ffb703;
+  --branco: #ffffff;
+  --erro: #b00020;
+  --ok: #1b6e3c;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--tinta);
+  background-color: rgb(255, 234, 244);
+}
+
+
+.imgRodape{
+margin-left: -200px;
+}
+
+.conteudo {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+@media (max-width: 800px) {
+  .conteudo { grid-template-columns: 1fr; }
+}
+
+
+#vitrine {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+  align-content: start;
+}
+
+.card {
+  background: var(--branco);
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.card img { width: 100%; height: auto; display: block; }
+.card-corpo {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+.card h3 { margin: 0; font-size: 1.05rem; }
+.preco { font-weight: 700; font-size: 1.2rem; margin: 0; }
+
+button {
+  background: var(--tinta);
+  color: var(--branco);
+  border: 0;
+  border-radius: 6px;
+  padding: 10px 14px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+button:hover { background: #22345e; }
+button:focus-visible, input:focus-visible { outline: 3px solid var(--destaque); outline-offset: 2px; }
+.card button { margin-top: auto; }
+
+
+#carrinho, #checkout, #confirmacao {
+  background: var(--branco);
+  border-radius: 10px;
+  padding: 16px;
+  align-self: start;
+}
+#carrinho h2, #checkout h2 { margin-top: 0; }
+#lista-carrinho { list-style: none; padding: 0; margin: 0; }
+#lista-carrinho li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 0;
+  border-bottom: 1px solid #dde3ea;
+}
+.btn-remover { background: var(--erro); padding: 6px 10px; font-size: .85rem; }
+.total { font-size: 1.2rem; }
+#btn-finalizar { width: 100%; background: var(--destaque); color: var(--tinta); font-weight: 700; }
+#btn-finalizar:hover { background: #ffc233; }
+
+
+#checkout, #confirmacao { grid-column: 1 / -1; }
+
+form { display: flex; flex-direction: column; gap: 6px; max-width: 480px; }
+label { font-weight: 600; margin-top: 8px; }
+input {
+  padding: 10px;
+  border: 1px solid #b8c2cf;
+  border-radius: 6px;
+  font-size: 1rem;
+  width: 100%;
+}
+.linha { display: flex; gap: 8px; }
+form > button[type="submit"] { margin-top: 16px; background: var(--ok); }
+
+.mensagem { min-height: 1.2em; margin: 6px 0 0; font-weight: 600; }
+.mensagem.erro { color: var(--erro); }
+.mensagem.sucesso { color: var(--ok); }
+
+#confirmacao { font-size: 1.15rem; border-left: 6px solid var(--ok); }
+
+.rodape { text-align: center; padding: 16px; font-size: .9rem; background-color: #ff9ec6;}
+
+
+[hidden] { display: none !important; }
